@@ -1,6 +1,6 @@
 # PEMROGRAMAN MOBILE
 ## Jobsheet 5 – Flutter 2 Navigate Flutter
-**Katalog Belanja Sepatu**
+**Katalog Belanja rotii*
 
 **Nama** : Sabrina Izzah Ramadhani
 **NIM** : 244107060013
@@ -24,9 +24,6 @@ Data produk dikelola melalui class model `Item` yang mencakup properti nama, har
 
 ### Katalog Utama (Home)
 Menggunakan GridView.builder dengan desain *clean look*. 
-* **Visual**: Setiap produk dibungkus dalam `Card` dengan `elevation` rendah untuk kesan modern.
-* **Interaksi**: Menggunakan `InkWell` untuk memberikan *feedback* visual saat user menekan produk.
-* **Identitas**: Footer statis ditambahkan di bagian bawah untuk menampilkan identitas pengembang.
 
 **Preview Home:**
 ![Screenshot Home](img/1.png)
